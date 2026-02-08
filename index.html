@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahul Rajpoot – Glass CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif;}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+
+  /* ANIMATED GRADIENT */
+  background:linear-gradient(120deg,#0f172a,#1e293b,#0f766e,#1e40af);
+  background-size:300% 300%;
+  animation:bgShift 14s ease infinite;
+}
+
+@keyframes bgShift{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* GLASS */
+.glass{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,0.18);
+  border-radius:22px;
+  box-shadow:0 25px 60px rgba(0,0,0,.35);
+}
+
+/* LAYOUT */
+.cv{
+  width:100%;
+  max-width:1350px;
+  display:grid;
+  grid-template-columns:32% 68%;
+  gap:24px;
+}
+
+/* LEFT */
+.left{
+  padding:40px;
+  color:white;
+}
+
+/* GRADIENT NAME */
+.left h1{
+  font-size:34px;
+  font-weight:700;
+  background:linear-gradient(90deg,#ffffff,#a5f3fc);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.left p{opacity:.85;margin-top:6px;}
+.section{margin-top:28px;}
+
+.skill{margin-top:14px;}
+
+.bar{
+  height:8px;
+  background:rgba(255,255,255,0.2);
+  border-radius:20px;
+  overflow:hidden;
+}
+.bar-fill{
+  height:8px;
+  width:0%;
+  background:white;
+  transition:width 1.5s ease;
+}
+
+/* RIGHT */
+.right{
+  padding:40px;
+  color:white;
+}
+
+.title{
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:18px;
+}
+
+/* CARDS */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+
+.card{
+  padding:22px;
+  border-radius:18px;
+  background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.2);
+  transition:.3s;
+}
+
+/* SOFT GLOW HOVER */
+.card:hover{
+  transform:translateY(-5px);
+  background:rgba(255,255,255,0.18);
+  box-shadow:0 0 25px rgba(20,184,166,.35);
+}
+
+.metric{font-size:30px;font-weight:700;}
+.icon{font-size:24px;margin-bottom:6px;}
+
+.footer{
+  margin-top:30px;
+  font-size:14px;
+  opacity:.85;
+}
+.footer a{
+  color:#a5f3fc;
+  text-decoration:none;
+}
+.footer a:hover{text-decoration:underline;}
+
+/* REVEAL */
+.reveal{
+  opacity:0;
+  transform:translateY(25px);
+  transition:.7s ease;
+}
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .cv{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+<!-- LEFT GLASS -->
+<div class="left glass reveal">
+
+<h1>Rahul Rajpoot</h1>
+<p>Full Stack Developer</p>
+<p>Java • Spring Boot • REST • React.js</p>
+
+<div class="section">
+<h3>Core Skills</h3>
+
+<div class="skill">Java & Spring Boot
+<div class="bar"><div class="bar-fill" data-width="92%"></div></div>
+</div>
+
+<div class="skill">REST & Microservices
+<div class="bar"><div class="bar-fill" data-width="88%"></div></div>
+</div>
+
+<div class="skill">React.js ⚛️
+<div class="bar"><div class="bar-fill" data-width="82%"></div></div>
+</div>
+
+<div class="skill">Agile & Scrum
+<div class="bar"><div class="bar-fill" data-width="85%"></div></div>
+</div>
+
+<div class="skill">FinTech Compliance
+<div class="bar"><div class="bar-fill" data-width="80%"></div></div>
+</div>
+
+</div>
+
+<div class="footer">
+📍 Hyderabad, India<br>
+📞 6264622906<br>
+✉️ rahulrajpoot741@gmail.com<br>
+🔗 <a href="https://linkedin.com/in/rahul-rajpoot-1bb988166" target="_blank">LinkedIn Profile</a>
+</div>
+
+</div>
+
+<!-- RIGHT GLASS -->
+<div class="right glass">
+
+<div class="title reveal">Technical Impact</div>
+<div class="grid">
+
+<div class="card reveal">
+<div class="icon">📉</div>
+<div class="metric">30%</div>
+Downtime Reduced
+</div>
+
+<div class="card reveal">
+<div class="icon">⚡</div>
+<div class="metric">25%</div>
+Faster APIs
+</div>
+
+<div class="card reveal">
+<div class="icon">🧩</div>
+<div class="metric">50+</div>
+REST APIs Built
+</div>
+
+<div class="card reveal">
+<div class="icon">🎨</div>
+Neat & Professional UI Screens
+</div>
+
+</div>
+
+<br><br>
+
+<div class="title reveal">Professional Summary</div>
+<p class="reveal" style="opacity:.9;line-height:1.7;">
+Full Stack Developer with 4+ years of experience building scalable enterprise
+systems, optimizing backend performance, and crafting clean UI
+experiences using React.js. Strong ownership mindset and Agile delivery.
+</p>
+
+</div>
+
+</div>
+
+<script>
+function reveal(){
+document.querySelectorAll('.reveal').forEach(el=>{
+const top = el.getBoundingClientRect().top;
+if(top < window.innerHeight - 80){
+el.classList.add('active');
+}
+});
+}
+window.addEventListener('scroll',reveal);
+reveal();
+
+window.addEventListener('load',()=>{
+document.querySelectorAll('.bar-fill').forEach(bar=>{
+bar.style.width = bar.dataset.width;
+});
+});
+</script>
+
+</body>
+</html>
